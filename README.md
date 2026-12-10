@@ -85,3 +85,12 @@
 ### 🛳 &nbsp;Your ticket ID for this visit
 
 ![](https://komarev.com/ghpvc/?username=liusheng22&label=PROFILE+VIEWS)
+
+### 🧰 &nbsp;微信数据工具（同作者）
+
+| 项目 | 用途 |
+| --- | --- |
+| [![wxkit](https://img.shields.io/github/stars/liusheng22/wxkit?label=wxkit&style=flat-square)](https://github.com/liusheng22/wxkit) | 微信 4.x 本地数据引擎 CLI（纯 Rust）：离线读/导出聊天记录、联系人、公众号归档，磁盘盘点与可回滚清理，内置 MCP 服务器（Claude / Codex 直接调用） |
+| [![export-wechat-emoji](https://img.shields.io/github/stars/liusheng22/export-wechat-emoji?label=export-wechat-emoji&style=flat-square)](https://github.com/liusheng22/export-wechat-emoji) | 一键导出微信收藏表情包（GUI + CLI，macOS / Linux / Windows），方便导入飞书、企微、钉钉 |
+
+教程与逆向笔记：[liusheng22.github.io/wxkit](https://liusheng22.github.io/wxkit/)
