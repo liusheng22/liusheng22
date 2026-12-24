@@ -51,7 +51,7 @@
 
 <p>
   <a href="https://lius.me/posts/"><img src="https://img.shields.io/badge/Blog-lius.me-0969DA?style=flat-square&amp;labelColor=333333&amp;logo=gitbook&amp;logoColor=white" alt="Blog · lius.me"></a>
-  <a href="https://x.com/liushen03427993"><img src="https://img.shields.io/badge/X-lius-0969DA?style=flat-square&amp;labelColor=333333&amp;logo=x&amp;logoColor=white" alt="X · lius"></a>
+  <a href="https://x.com/liushen03427993"><img src="https://img.shields.io/badge/-lius-0969DA?style=flat-square&amp;labelColor=333333&amp;logo=x&amp;logoColor=white" alt="X · lius"></a>
   <a href="mailto:black.liusheng@gmail.com"><img src="https://img.shields.io/badge/Email-black.liusheng%40gmail.com-0969DA?style=flat-square&amp;labelColor=333333&amp;logo=gmail&amp;logoColor=white" alt="Email · black.liusheng@gmail.com"></a>
 </p>
 
