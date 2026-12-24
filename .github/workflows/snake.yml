@@ -22,6 +22,7 @@ jobs:
       - name: Generate GitHub contribution grid snake SVGs
         uses: Platane/snk@v3
         with:
+          github_token: ${{ secrets.SNAKE_GITHUB_TOKEN }}
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake-light.svg?palette=github-light&color_snake=#1a7f37
